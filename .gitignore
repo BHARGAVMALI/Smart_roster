@@ -1,0 +1,19 @@
+# Python virtual environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local application data
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Environment and editor files
+.env
+.vscode/
+.idea/
+
+# Test and build artifacts
+.pytest_cache/
+coverage.xml
+htmlcov/
